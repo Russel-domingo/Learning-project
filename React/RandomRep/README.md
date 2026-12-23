@@ -5,7 +5,8 @@ A simple React application that helps users discover random GitHub repositories 
 This project uses the GitHub REST API to fetch repository information and display details such as the repository name, description, programming language, stars, forks, and open issues.
 
 This is a personal learning project built to practice React, API integration, state management, and Tailwind CSS.
-
+## Project Url
+https://randomrep-three.vercel.app/
 ## Features
 
 - Language Selection – Choose a programming language to discover repositories.
@@ -43,13 +44,13 @@ Make sure you have installed:
 1. Clone the repository
 
 ```bash
-  https://github.com/Russel-domingo/Learning-project/tree/main/React/RandomRep
+https://github.com/Russel-domingo/Learning-project/tree/main/React/RandomRep
 ```
 
 2. Navigate to the project folder
 
 ```bash
-cd RandomRep
+cd Learning-project/React/RandomRep
 ```
 
 3. Install dependencies
