@@ -1,7 +1,7 @@
 
 import { createServer } from 'node:http';
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT;
 
 const users = [
     { id: 1, name: 'John Doe' },

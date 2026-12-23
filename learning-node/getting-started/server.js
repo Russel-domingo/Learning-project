@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT;
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -40,7 +40,7 @@ const server = http.createServer(async (req, res) => {
         res.end(data);
 
     } catch (err) {
-        console.error(err);
+        console.log(err);
 
         res.writeHead(500, {
             'Content-Type': 'text/plain'
